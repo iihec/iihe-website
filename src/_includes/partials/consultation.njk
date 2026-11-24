@@ -78,6 +78,16 @@
         </fieldset>
       </div>
       <div class="field full">
+        <fieldset>
+          <legend>Best time to call (Monday to Friday)</legend>
+          <div class="chips">
+            {% for o in ["Any time", "Morning, 8 am to 12 pm", "Afternoon, 12 to 5 pm"] %}
+            <label class="chip"><input type="radio" name="call_time" value="{{ o }}"{% if loop.first %} checked{% endif %}><span>{{ o }}</span></label>
+            {% endfor %}
+          </div>
+        </fieldset>
+      </div>
+      <div class="field full">
         <label for="f-q">Your question <span class="opt">(optional)</span></label>
         <textarea id="f-q" name="question" rows="4"></textarea>
       </div>
