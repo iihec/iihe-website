@@ -31,6 +31,7 @@ PAGES = [
     ("post-pathway", "News article: How the UK Degree Pathway Works in Cambodia", "news/how-the-uk-degree-pathway-works-in-cambodia/index.html"),
     ("post-bac2", "News article: What to Study After BAC II", "news/what-to-study-after-bac-ii/index.html"),
     ("post-choose", "News article: Business or Software Engineering", "news/business-or-software-engineering/index.html"),
+    ("post-britcham", "News article: IIHE Cambodia Joins the British Chamber of Commerce Cambodia", "news/iihe-cambodia-joins-britcham/index.html"),
 ]
 
 # Text-level elements: one translatable unit unless they contain further structure.

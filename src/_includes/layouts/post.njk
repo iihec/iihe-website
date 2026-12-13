@@ -10,7 +10,7 @@ layout: layouts/base.njk
       <h1 class="h1">{{ title }}</h1>
       <p class="lead">{{ summary }}</p>
     </header>
-    <div class="article-art">{% if image %}{{ photo(image, "", sizes="(min-width: 960px) 960px, 100vw") }}{% else %}{{ art(cover or "default") }}{% endif %}</div>
+    <div class="article-art">{% if image %}{{ photo(image, imageAlt or "", sizes="(min-width: 960px) 960px, 100vw") }}{% else %}{{ art(cover or "default") }}{% endif %}</div>
     <div class="prose">
       {{ content | safe }}
     </div>

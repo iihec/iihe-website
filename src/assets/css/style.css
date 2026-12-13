@@ -422,6 +422,9 @@ a.lang::after { content: ""; position: absolute; inset: -12px -10px; }
 @media (min-width: 768px) { .prose table { font-size: 16px; } }
 .prose th, .prose td { padding: 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .prose th { background: var(--soft); font-size: 12px; letter-spacing: .04em; color: var(--charcoal); }
+.prose figure { margin: 2em 0; }
+.prose figure img { display: block; width: 100%; height: auto; }
+.prose figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--bluegrey); }
 .prose blockquote { margin: 1.5em 0; border-left: 4px solid var(--red); padding: 4px 0 4px 24px; font-family: var(--font-display); font-size: 20px; color: var(--charcoal); }
 .back-link { display: inline-block; margin-bottom: 12px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--bluegrey); }
 

@@ -48,7 +48,9 @@ collections:
           - { label: Options / choices, value: bac2 }
           - { label: Business vs Software, value: compare }
           - { label: Campus, value: campus }
-      - { label: Photo (optional, replaces the card graphic), name: image, widget: select, required: false, options: [students-classroom-group, trainer-support, students-group-project, students-campus-laptop, students-library-study, software-student-monitor, student-laptop-green, student-laptop-window, admissions-smile] }
+      - { label: Photo (optional, replaces the card graphic), name: image, widget: select, required: false, options: [students-classroom-group, trainer-support, students-group-project, students-campus-laptop, students-library-study, software-student-monitor, student-laptop-green, student-laptop-window, admissions-smile, britcham-certificate, britcham-ceremony] }
+      - { label: "Photo description (for screen readers)", name: imageAlt, widget: string, required: false }
+      - { label: "Share image file (optional)", name: shareImage, widget: string, required: false }
       - { label: Article, name: body, widget: markdown }
 
   - name: settings
